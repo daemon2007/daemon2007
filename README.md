@@ -19,6 +19,18 @@
 
 ---
 
+## 🚀 Start here
+
+| I want to… | Download for Windows x64 | Walkthrough |
+| --- | --- | --- |
+| 🎮 Play in HD | [Player v0.1.5-beta](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.5-beta/LOD-HD-Player-v0.1.5-beta-win64.zip) · 538 MiB | [Install & play](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/PLAYER_INSTALL.md) |
+| 🎨 Create characters and poses | [Studio v0.3.3-beta](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.3-beta/LOD-Character-Studio-v0.3.3-beta-win64.zip) + [Starter Assets](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip) | [First steps](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) |
+| 🔄 Try my edits in the game | Add the [Studio Companion](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.3-beta/LOD-Character-Studio-v0.3.3-beta-companion-win64.zip) to your Player and Studio setup | [Live Game](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/LIVE_GAME.md) |
+
+**First time playing?** Follow the install guide to prepare Severed Chains and Java 25. Extract the Player ZIP, run `Setup.cmd`, then open `Play HD.cmd` in your installation folder. Choose `Play Native.cmd` to see the original models.
+
+---
+
 ## 🎬 Watch It In Action
 
 <table>
@@ -43,18 +55,6 @@
     </td>
   </tr>
 </table>
-
----
-
-## 🚀 Start Here
-
-| What do you want to do? | Direct Download (Windows 64-bit) | Quick Guide |
-| --- | --- | --- |
-| 🎮 **Play the HD Remaster** | [**`LOD HD Player v0.1.5-beta`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.5-beta/LOD-HD-Player-v0.1.5-beta-win64.zip) (`538 MiB`) | [4-Step Install Guide](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/PLAYER_INSTALL.md) |
-| 🎨 **Import 3D Models or Edit Animations** | [**`LOD Character Studio v0.3.3-beta`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.3-beta/LOD-Character-Studio-v0.3.3-beta-win64.zip) (`61.9 MiB`) | [Studio First Steps](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) |
-
-> [!TIP]
-> **New to this?** Start with **LOD HD Player** — unzip, double-click `Setup.cmd`, then `Play HD.cmd`. Switch back to original PS1 models anytime with `Play Native.cmd`.
 
 ---
 
