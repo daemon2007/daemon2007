@@ -1,43 +1,97 @@
 <div align="center">
 
-# ⚔️ The Legend of Dragoon — HD Remaster (Community Beta)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.jpg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.jpg" />
+  <img alt="The Legend of Dragoon — Community HD Remaster & LOD Character Studio" src="assets/hero-dark.jpg" width="100%" />
+</picture>
 
-**Unofficial, noncommercial HD character remaster & 3D character studio for Windows, built on [Severed Chains](https://github.com/Legend-of-Dragoon-Modding/Severed-Chains).**
+<br /><br />
 
-[![LOD HD Player Latest](https://img.shields.io/github/v/release/daemon2007/LOD-HD-Player?label=LOD%20HD%20Player&color=c81e1e&style=for-the-badge)](https://github.com/daemon2007/LOD-HD-Player/releases/latest)
-[![LOD Character Studio Latest](https://img.shields.io/github/v/release/daemon2007/LOD-Studio?label=LOD%20Studio&color=6d28d9&style=for-the-badge)](https://github.com/daemon2007/LOD-Studio/releases/latest)
-[![Watch Showcase](https://img.shields.io/badge/YouTube-LOD%20Studio%20%2B%20HD%20Play-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=Z8pGTjOpOmM)
+<a href="https://github.com/daemon2007/LOD-HD-Player/releases/latest">
+  <img src="assets/btn-download-player.svg" alt="Download Player v0.1.6-beta" height="40" />
+</a>
+&nbsp;
+<a href="https://github.com/daemon2007/LOD-Studio/releases/latest">
+  <img src="assets/btn-download-studio.svg" alt="Download Studio v0.4.0-beta" height="40" />
+</a>
+&nbsp;
+<a href="https://daemon2007.github.io/LOD-HD-Player/">
+  <img src="assets/btn-live-showcase.svg" alt="Interactive Showcase" height="40" />
+</a>
+&nbsp;
+<a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM">
+  <img src="assets/btn-watch-demo.svg" alt="Watch Demo" height="40" />
+</a>
 
-![Windows x64](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white)
-![All 9 Playable Characters](https://img.shields.io/badge/Playable%20Cast-All%209%20in%20HD-16a34a?style=flat-square)
-![Native Toggle](https://img.shields.io/badge/Fallback-One--Click%20PS1%20Native-2563eb?style=flat-square)
+<br /><br />
+
+<sub><b>Windows 10/11 x64</b> &nbsp;·&nbsp; Built on <a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains">Severed Chains 3.0.0</a> &nbsp;·&nbsp; Player <b>v0.1.6-beta</b> &nbsp;·&nbsp; LOD Character Studio <b>v0.4.0-beta</b></sub><br />
+<sub>Unofficial, noncommercial community beta. No original PS1 game files are included — supply your own NTSC-U <i>The Legend of Dragoon</i> discs.</sub>
 
 </div>
 
-> [!NOTE]
-> **No original PS1 game files are included.** You supply your own original NTSC-U *The Legend of Dragoon* discs (or an existing Severed Chains `files` folder).
+<br />
+
+## Visual Comparison
+
+Explore the full **[Interactive 4K Before / After Drag Showcase →](https://daemon2007.github.io/LOD-HD-Player/#compare)**
+
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://daemon2007.github.io/LOD-HD-Player/#compare">
+        <img src="assets/compare-queenfury.jpg" alt="Queen Fury Party 4K Native PS1 vs HD Remaster" width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://daemon2007.github.io/LOD-HD-Player/#compare">
+        <img src="assets/compare-albert.jpg" alt="Albert and Dart 4K Native PS1 vs HD Remaster" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🚀 Start here
+## Highlights
 
-| I want to… | Download for Windows x64 | Walkthrough |
+<table>
+  <tr>
+    <td width="33.3%" valign="top">
+      <h3>Recalibrated 9-Hero Roster</h3>
+      <p>Updated battle and unarmed outside-battle HD models for <b>Dart (V3)</b>, Lavitz, Shana, Rose, Albert, Haschel, Meru, Kongol, and Miranda — with improved wrist/grip alignment, Kongol's face-weight fix, default walk/run fixes, and select story bosses.</p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3>LOD Character Studio</h3>
+      <p>Import custom rigged 3D battle and field models for all 9 playable heroes, build custom battle weapons &amp; animated bows, inspect single-clip animation diagnostics, and learn offline with <b>Interactive Academy v27</b>.</p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3>Native Fallback &amp; Updater</h3>
+      <p>Switch between <code>Play HD.cmd</code> and <code>Play Native.cmd</code> anytime while sharing saves safely. Already on Player <code>v0.1.5-beta</code>? Run <code>Update.cmd</code> to upgrade in place (<code>v0.1.4-beta</code> and earlier run <code>Setup.cmd</code>).</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Start Here
+
+| I want to… | Download for Windows x64 | Guide |
 | --- | --- | --- |
-| 🎮 Play in HD | [Player v0.1.5-beta](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.5-beta/LOD-HD-Player-v0.1.5-beta-win64.zip) · 538 MiB | [Install & play](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/PLAYER_INSTALL.md) |
-| 🎨 Create characters and poses | [Studio v0.3.3-beta](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.3-beta/LOD-Character-Studio-v0.3.3-beta-win64.zip) + [Starter Assets](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip) | [First steps](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) |
-| 🔄 Try my edits in the game | Add the [Studio Companion](https://github.com/daemon2007/LOD-Studio/releases/download/v0.3.3-beta/LOD-Character-Studio-v0.3.3-beta-companion-win64.zip) to your Player and Studio setup | [Live Game](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/LIVE_GAME.md) |
-
-**First time playing?** Follow the install guide to prepare Severed Chains and Java 25. Extract the Player ZIP, run `Setup.cmd`, then open `Play HD.cmd` in your installation folder. Choose `Play Native.cmd` to see the original models.
+| **Play in HD** | [**`LOD-HD-Player-v0.1.6-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.6-beta/LOD-HD-Player-v0.1.6-beta-win64.zip) (757.5 MiB) — or run `Update.cmd` from `v0.1.5-beta` | [Install &amp; Play](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/PLAYER_INSTALL.md) |
+| **Create characters, weapons &amp; poses** | [**`LOD-Character-Studio-v0.4.0-beta-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-win64.zip) (63.4 MiB) + [Starter Assets](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip) | [Studio First Steps](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) |
+| **Test edits live in-game** | Add [**`LOD-Character-Studio-v0.4.0-beta-companion-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-companion-win64.zip) (109.7 MiB, pairs with Player `v0.1.6-beta`) | [Live Game Guide](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/LIVE_GAME.md) |
 
 ---
 
-## 🎬 Watch It In Action
+## Watch It In Action
 
 <table>
   <tr>
     <td align="center" width="50%">
       <a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM">
-        <img src="https://img.youtube.com/vi/Z8pGTjOpOmM/maxresdefault.jpg" alt="LOD Studio + HD Play (Beta)" width="100%" />
+        <img src="https://img.youtube.com/vi/Z8pGTjOpOmM/maxresdefault.jpg" alt="LOD Character Studio + HD Play (Beta)" width="100%" />
       </a>
       <br />
       <strong><a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM">▶ LOD Studio + HD Play (Beta)</a></strong>
@@ -58,9 +112,20 @@
 
 ---
 
-## 📦 Project Repositories
+## Project Ecosystem
 
-- ⚔️ **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** — Play *The Legend of Dragoon* in HD on Windows (all 9 playable characters + V3 Dart, Urobolus, cloaked Lloyd, Feyrbrand, Hoax Kongol, and Emperor Doel).
-- 🎨 **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** — Import custom rigged 3D models for all 9 playable characters (battle & outside battle), edit animations, and learn with the built-in Interactive Academy.
-- 📖 **[LOD-HD-Documentation](https://github.com/daemon2007/LOD-HD-Documentation)** — Step-by-step install guides, Studio & Live Game walkthroughs, release notes, and known limitations.
-- 🧱 **[LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets)** — Starter rigs and authoring assets for LOD Character Studio *(ordinary players do not need this repo)*.
+| Repository | Purpose | Latest |
+| --- | --- | --- |
+| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.6-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.6-beta) |
+| **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** | LOD Character Studio (formerly HD Pose Studio): 9-character &amp; weapon importer, animation diagnostics &amp; Interactive Academy v27 | [`v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta) |
+| **[LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets)** | Starter packs, 9-character authoring rigs, weapons &amp; clip policy | [Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) |
+| **[LOD-HD-Documentation](https://github.com/daemon2007/LOD-HD-Documentation)** | Install guides, Studio walkthroughs, release notes &amp; known limitations | [Handbook](https://github.com/daemon2007/LOD-HD-Documentation) |
+
+<p align="center">
+  <sub>
+    <a href="https://github.com/daemon2007/LOD-HD-Documentation/blob/main/PLAYER_INSTALL.md">Install &amp; Play</a> &nbsp;·&nbsp;
+    <a href="https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md">Studio First Steps</a> &nbsp;·&nbsp;
+    <a href="https://github.com/daemon2007/LOD-HD-Documentation/blob/main/RELEASE_NOTES.md">Release Notes</a> &nbsp;·&nbsp;
+    <a href="https://github.com/daemon2007/LOD-HD-Documentation/blob/main/KNOWN_LIMITATIONS.md">Known Limitations</a>
+  </sub>
+</p>
