@@ -8,21 +8,13 @@
 
 <br /><br />
 
-<a href="https://github.com/daemon2007/LOD-HD-Player/releases/latest">
-  <img src="assets/btn-download-player.svg" alt="Download Player v0.1.6-beta" height="40" />
-</a>
+<a href="https://github.com/daemon2007/LOD-HD-Player/releases/latest"><img src="assets/btn-download-player.svg" alt="Download HD Player" height="40" /></a>
 &nbsp;
-<a href="https://github.com/daemon2007/LOD-Studio/releases/latest">
-  <img src="assets/btn-download-studio.svg" alt="Download Studio v0.4.0-beta" height="40" />
-</a>
+<a href="https://github.com/daemon2007/LOD-Studio/releases/latest"><img src="assets/btn-download-studio.svg" alt="Download LOD Studio" height="40" /></a>
 &nbsp;
-<a href="https://daemon2007.github.io/LOD-HD-Player/">
-  <img src="assets/btn-live-showcase.svg" alt="Interactive Showcase" height="40" />
-</a>
+<a href="https://daemon2007.github.io/LOD-HD-Player/"><img src="assets/btn-live-showcase.svg" alt="Interactive Showcase" height="40" /></a>
 &nbsp;
-<a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM">
-  <img src="assets/btn-watch-demo.svg" alt="Watch Demo" height="40" />
-</a>
+<a href="https://www.youtube.com/watch?v=Z8pGTjOpOmM"><img src="assets/btn-watch-demo.svg" alt="Watch Demo" height="40" /></a>
 
 <br /><br />
 
