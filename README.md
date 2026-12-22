@@ -18,7 +18,7 @@
 
 <br /><br />
 
-<sub><b>Windows 10/11 x64</b> &nbsp;·&nbsp; Built on <a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains">Severed Chains 3.0.0</a> &nbsp;·&nbsp; Player <b>v0.1.7-beta</b> &nbsp;·&nbsp; LOD Character Studio <b>v0.4.0-beta</b></sub><br />
+<sub><b>Windows 10/11 x64</b> &nbsp;·&nbsp; Built on <a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains">Severed Chains 3.0.0</a> &nbsp;·&nbsp; Player <b>v0.1.8-beta</b> &nbsp;·&nbsp; LOD Character Studio <b>v0.4.0-beta</b></sub><br />
 <sub>Unofficial, noncommercial community beta. No original PS1 game files are included — supply your own NTSC-U <i>The Legend of Dragoon</i> discs.</sub>
 
 </div>
@@ -71,9 +71,9 @@ Explore the full **[Interactive 4K Before / After Drag Showcase →](https://dae
 
 | I want to… | Download for Windows x64 | Guide |
 | --- | --- | --- |
-| **Play in HD** | [**`LOD-HD-Player-v0.1.7-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.7-beta/LOD-HD-Player-v0.1.7-beta-win64.zip) (796.6 MiB) — or run `Update.cmd` from `v0.1.5-beta` / `v0.1.6-beta` | [Install &amp; Play](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/PLAYER_INSTALL.md) |
+| **Play in HD** | [**`LOD-HD-Player-v0.1.8-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.8-beta/LOD-HD-Player-v0.1.8-beta-win64.zip) (792.3 MiB) — or run `Update.cmd` from `v0.1.5-beta` or later | [Install &amp; Play](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/PLAYER_INSTALL.md) |
 | **Create characters, weapons &amp; poses** | [**`LOD-Character-Studio-v0.4.0-beta-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-win64.zip) (63.4 MiB) + [Starter Assets](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip) | [Studio First Steps](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) |
-| **Test edits live in-game** | Add [**`LOD-Character-Studio-v0.4.0-beta-companion-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-companion-win64.zip) (109.7 MiB, pairs with Player `v0.1.6-beta` or `v0.1.7-beta`) | [Live Game Guide](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/LIVE_GAME.md) |
+| **Test edits live in-game** | Add [**`LOD-Character-Studio-v0.4.0-beta-companion-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-companion-win64.zip) (109.7 MiB, pairs with Player `v0.1.6-beta` to `v0.1.8-beta`) | [Live Game Guide](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/LIVE_GAME.md) |
 
 ---
 
@@ -108,7 +108,7 @@ Explore the full **[Interactive 4K Before / After Drag Showcase →](https://dae
 
 | Repository | Purpose | Latest |
 | --- | --- | --- |
-| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.7-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.7-beta) |
+| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.8-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.8-beta) |
 | **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** | LOD Character Studio (formerly HD Pose Studio): 9-character &amp; weapon importer, animation diagnostics &amp; Interactive Academy v27 | [`v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta) |
 | **[LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets)** | Starter packs, 9-character authoring rigs, weapons &amp; clip policy | [Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) |
 | **[LOD-HD-Documentation](https://github.com/daemon2007/LOD-HD-Documentation)** | Install guides, Studio walkthroughs, release notes &amp; known limitations | [Handbook](https://github.com/daemon2007/LOD-HD-Documentation) |
