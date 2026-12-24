@@ -18,7 +18,7 @@
 
 <br /><br />
 
-<sub><b>Windows 10/11 x64</b> &nbsp;·&nbsp; Built on <a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains">Severed Chains 3.0.0</a> &nbsp;·&nbsp; Player <b>v0.1.9-beta</b> &nbsp;·&nbsp; LOD Character Studio <b>v0.4.0-beta</b></sub><br />
+<sub><b>Windows 10/11 x64</b> &nbsp;·&nbsp; Built on <a href="https://github.com/Legend-of-Dragoon-Modding/Severed-Chains">Severed Chains 3.0.0</a> &nbsp;·&nbsp; Player <b>v0.2.0-beta</b> &nbsp;·&nbsp; LOD Character Studio <b>v0.4.0-beta</b></sub><br />
 <sub>Unofficial, noncommercial community beta. No original PS1 game files are included — supply your own NTSC-U <i>The Legend of Dragoon</i> discs.</sub>
 
 </div>
@@ -46,14 +46,14 @@ Explore the full **[Interactive 4K Before / After Drag Showcase →](https://dae
 
 ---
 
-## What's New in `v0.1.9-beta`
+## What's New in `v0.2.0-beta`
 
-- **Setup can recover.** If an older Setup stopped partway, the new one moves the unfinished install aside and starts fresh. Disc errors now say what is wrong.
-- **Bug fixes:** camera and scenery out of step in Hellena Prison, turning in cutscenes, see-through models on some graphics drivers, and the "Too many items" screen.
-- **Steadier play:** less memory build-up in long sessions, and safer saving if the game crashes while it writes a save.
-- **Three HD farmers**, the first HD villagers.
+- **More of qmqz's free 4K pack:** a new **HD Backgrounds** window has eight switches for backgrounds, HD menus and text, battle arenas, a 4K world map and battle effects. All are off until you turn them on. The pack is a separate download.
+- **60 FPS battles (Experimental):** smoother battles in Play HD, no pack needed. Off by default.
+- **Easier updates:** `Update.cmd` shows progress, continues after a dropped connection and backs up your saves first. Play HD can tell you when a newer version is out.
+- **22 more HD villagers**, 25 in total, and they stand more naturally.
 
-**Already installed?** Run `Update.cmd` (from `v0.1.5-beta` or later). [Full release notes](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.9-beta)
+**Already installed?** Run `Update.cmd` (from `v0.1.5-beta` or later). [Full release notes](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.0-beta)
 
 ---
 
@@ -82,9 +82,9 @@ Explore the full **[Interactive 4K Before / After Drag Showcase →](https://dae
 
 | I want to… | Download for Windows x64 | Guide |
 | --- | --- | --- |
-| **Play in HD** | [**`LOD-HD-Player-v0.1.9-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.1.9-beta/LOD-HD-Player-v0.1.9-beta-win64.zip) (806.3 MiB) — or run `Update.cmd` from `v0.1.5-beta` or later | [Install &amp; Play](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/PLAYER_INSTALL.md) |
+| **Play in HD** | [**`LOD-HD-Player-v0.2.0-beta-win64.zip`**](https://github.com/daemon2007/LOD-HD-Player/releases/download/v0.2.0-beta/LOD-HD-Player-v0.2.0-beta-win64.zip) (844.4 MiB) — or run `Update.cmd` from `v0.1.5-beta` or later | [Install &amp; Play](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/PLAYER_INSTALL.md) |
 | **Create characters, weapons &amp; poses** | [**`LOD-Character-Studio-v0.4.0-beta-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-win64.zip) (63.4 MiB) + [Starter Assets](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip) | [Studio First Steps](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) |
-| **Test edits live in-game** | Add [**`LOD-Character-Studio-v0.4.0-beta-companion-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-companion-win64.zip) (109.7 MiB, pairs with Player `v0.1.6-beta` to `v0.1.9-beta`) | [Live Game Guide](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/LIVE_GAME.md) |
+| **Test edits live in-game** | Add [**`LOD-Character-Studio-v0.4.0-beta-companion-win64.zip`**](https://github.com/daemon2007/LOD-Studio/releases/download/v0.4.0-beta/LOD-Character-Studio-v0.4.0-beta-companion-win64.zip) (109.7 MiB, pairs with Player `v0.1.6-beta` to `v0.2.0-beta`) | [Live Game Guide](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/LIVE_GAME.md) |
 
 ---
 
@@ -119,7 +119,7 @@ Explore the full **[Interactive 4K Before / After Drag Showcase →](https://dae
 
 | Repository | Purpose | Latest |
 | --- | --- | --- |
-| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.1.9-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.1.9-beta) |
+| **[LOD-HD-Player](https://github.com/daemon2007/LOD-HD-Player)** | Modified Severed Chains engine, Windows Player installer &amp; updater | [`v0.2.0-beta`](https://github.com/daemon2007/LOD-HD-Player/releases/tag/v0.2.0-beta) |
 | **[LOD-Studio](https://github.com/daemon2007/LOD-Studio)** | LOD Character Studio (formerly HD Pose Studio): 9-character &amp; weapon importer, animation diagnostics &amp; Interactive Academy v27 | [`v0.4.0-beta`](https://github.com/daemon2007/LOD-Studio/releases/tag/v0.4.0-beta) |
 | **[LOD-HD-Assets](https://github.com/daemon2007/LOD-HD-Assets)** | Starter packs, 9-character authoring rigs, weapons &amp; clip policy | [Releases](https://github.com/daemon2007/LOD-HD-Assets/releases) |
 | **[LOD-HD-Documentation](https://github.com/daemon2007/LOD-HD-Documentation)** | Install guides, Studio walkthroughs, release notes &amp; known limitations | [Handbook](https://github.com/daemon2007/LOD-HD-Documentation) |
