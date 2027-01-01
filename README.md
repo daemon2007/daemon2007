@@ -64,7 +64,7 @@ Explore the full **[Interactive 4K Before / After Drag Showcase →](https://dae
 
 Import rigged battle and field models for all nine heroes, adjust weapon grips, animate bowstrings and preview pose corrections. The built-in Interactive Academy walks you through your first project.
 
-1. Download [Studio for Windows](https://github.com/daemon2007/LOD-Studio/releases/latest) and the [starter assets](https://github.com/daemon2007/LOD-HD-Assets/releases/latest).
+1. Download [Studio for Windows](https://github.com/daemon2007/LOD-Studio/releases/latest) and the [starter assets](https://github.com/daemon2007/LOD-HD-Assets/releases/download/v0.1.0-beta/M3-4B1_STUDIO_STARTER_ASSETS.zip).
 2. Follow [Studio First Steps](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/STUDIO_FIRST_STEPS.md) to import a character.
 3. To test edits in-game, check [Player compatibility](https://github.com/daemon2007/LOD-HD-Documentation/blob/main/LIVE_GAME.md) and download the matching Companion ZIP from the Studio release.
 
